@@ -2,12 +2,12 @@
 # AUTHOR: ordinaryzzyy
 # UPDATED: 2026-12-13
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 92
+# DOMAIN-SUFFIX: 93
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 98
+# TOTAL: 99
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -212,3 +212,7 @@ DOMAIN-SUFFIX,qcplatform-app.cn-hangzhou.log.aliyuncs.com
 DOMAIN-SUFFIX,anythinktech.com
 # 心动/TapDB 游戏数据统计（448 次高频重试，升格静默丢弃）
 DOMAIN-SUFFIX,tapdb.net
+
+# Baidu - Telemetry / Security SDK
+# 百度安全风控与跨应用设备指纹上报 SDK（sofire.baidu.com:443，单次日志普通 REJECT 重试 8 次，升格静默丢弃强制退避）
+DOMAIN-SUFFIX,sofire.baidu.com
