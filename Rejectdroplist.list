@@ -1,13 +1,13 @@
 # NAME: rejectdroplist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-12
+# UPDATED: 2026-12-13
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 88
+# DOMAIN-SUFFIX: 89
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 94
+# TOTAL: 95
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -58,6 +58,8 @@ DOMAIN-SUFFIX,dataflow.biliapi.com
 DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com
 # 知乎客户端广告与推荐追踪域（静默丢弃防重试）
 DOMAIN-SUFFIX,sugar.zhihu.com
+# 知乎客户端 MQTT 长连推送与状态上报域（mqtt.zhihu.com:443，单次日志普通 REJECT 重试 6 次，升格静默丢弃强制退避）
+DOMAIN-SUFFIX,mqtt.zhihu.com
 
 # ZXID / Mobile Service
 # 卓信 ID 设备指纹与跨应用追踪 SDK（zxid-m.mobileservice.cn，高频重试静默丢弃）
