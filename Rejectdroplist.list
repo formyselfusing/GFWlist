@@ -2,12 +2,12 @@
 # AUTHOR: ordinaryzzyy
 # UPDATED: 2026-12-13
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 90
+# DOMAIN-SUFFIX: 91
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 96
+# TOTAL: 97
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -168,6 +168,8 @@ DOMAIN-SUFFIX,zztfly.com
 DOMAIN-SUFFIX,getui.net
 # 个推 SDK 推送/设备上报（sdk-open-phone.getui.com 高频重连）
 DOMAIN-SUFFIX,sdk-open-phone.getui.com
+# 个推 SDK 推送与设备信息上报节点（c-hzgt2.getui.com:443，单次日志普通 REJECT 重试 6 次，补齐个推静默丢弃覆盖）
+DOMAIN-SUFFIX,c-hzgt2.getui.com
 
 # Kuaishou Ads
 # 快手联盟/磁力引擎移动广告 SDK 主域（静默丢弃防高频重试）
