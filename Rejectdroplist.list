@@ -1,13 +1,13 @@
 # NAME: rejectdroplist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-13
+# UPDATED: 2026-12-14
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 93
+# DOMAIN-SUFFIX: 113
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 99
+# TOTAL: 119
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -24,6 +24,8 @@ DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao2.com
 # 火山引擎 APMPlus 性能与异常监控上报域（高频重连静默丢弃）
 DOMAIN-SUFFIX,apmplus.volces.com
+# 火山引擎移动端安全风控与设备指纹 SDK（mssdk.volces.com，全天普通 REJECT 重试 80 次，与 mssdk.bytedance.com 配套升格静默丢弃）
+DOMAIN-SUFFIX,mssdk.volces.com
 
 # ByteDance - Telemetry / Logs（字节系高频日志与埋点，从 AdRules 普通 REJECT 升格为 REJECT-DROP 降噪省电）
 # 字节跳动数据采集/日志上报（单小时数百次重连）
@@ -39,6 +41,15 @@ DOMAIN,p3-ad-sign.byteimg.com
 DOMAIN-SUFFIX,mssdk.bytedance.com
 # 字节广告素材域（38 次高频重试，与 p3-ad-sign.byteimg.com 配套静默丢弃）
 DOMAIN,p9-ad-sign.byteimg.com
+# 字节跳动移动端性能与异常监控上报（mon.snssdk.com，全天普通 REJECT 重试 722 次，升格静默丢弃抑制风暴）
+DOMAIN-SUFFIX,mon.snssdk.com
+# 字节跳动数据采集/日志上报兄弟域（dig.zjurl.cn，全天普通 REJECT 重试 66 次，与 dig.bdurl.net 配套升格静默丢弃）
+DOMAIN-SUFFIX,dig.zjurl.cn
+# 字节跳动配置/AB 测试与埋点上报域（polaris 86 次、vcs 42 次、timon 42 次、abtest-ch 40 次，升格静默丢弃降噪）
+DOMAIN-SUFFIX,polaris.zijieapi.com
+DOMAIN-SUFFIX,vcs.zijieapi.com
+DOMAIN-SUFFIX,timon.zijieapi.com
+DOMAIN-SUFFIX,abtest-ch.snssdk.com
 
 # Xiaohongshu（小红书埋点与性能监控）
 # 小红书数据埋点主域
@@ -48,6 +59,8 @@ DOMAIN-SUFFIX,apm-native.xiaohongshu.com
 DOMAIN-SUFFIX,lng.xiaohongshu.com
 # 小红书前端 APM 监控（64 次高频重试，与 apm-native 配套）
 DOMAIN-SUFFIX,apm-fe.xiaohongshu.com
+# 小红书备用数据埋点上报（t3.xiaohongshu.com，全天普通 REJECT 重试 194 次，从 Rejectlist 迁移升格静默丢弃）
+DOMAIN-SUFFIX,t3.xiaohongshu.com
 
 # Bilibili
 # 哔哩哔哩客户端数据流与埋点上报域（普通 REJECT 触发高频重试，升格 REJECT-DROP）
@@ -93,6 +106,13 @@ DOMAIN-SUFFIX,ctlcdn.net
 DOMAIN-SUFFIX,whinbrook.com
 # 国内视频 PCDN 边缘调度节点（pchyd-vd2-p.lcftech.com，3 次落入 FINAL）
 DOMAIN-SUFFIX,lcftech.com
+# 字节系 9681 端口 PCDN/物联网推送马甲域（iot-hub-prod*.plovercrest.com:9681，10 次落入 FINAL 走代理 UDP，与 ndcpp/whinbrook 同源）
+DOMAIN-SUFFIX,plovercrest.com
+# 第三方高端口随机哈希 PCDN 边缘节点（54 位随机哈希子域 :16718/:16723，wuchuyun 16 次 + beta456 1 次经直连潜伏，静默丢弃防偷跑上行）
+DOMAIN-SUFFIX,wuchuyun.com
+DOMAIN-SUFFIX,beta456.com
+# 第三方高端口随机子域 PCDN 节点（*.ydycdn.cn:58001，9 次借 .cn 直连潜伏，静默丢弃防偷跑上行）
+DOMAIN-SUFFIX,ydycdn.cn
 
 # Community PCDN / P2P-STUN Blocklist（2026 社区活跃 PCDN 规则库精选补漏，已去重 Cats-Team AdRules 并剔除误杀，与上方本人自抓 PCDN 区分）
 # --- Tier 1：第三方纯 PCDN / 边缘云独立主域 ---
@@ -204,6 +224,12 @@ DOMAIN-SUFFIX,h-adashx.ut.taobao.com
 DOMAIN-SUFFIX,loggw-ex.alipay.com
 # 中国移动中移互联网 APM 性能埋点（dc.cmicapm.com:7080，原落入 FINAL）
 DOMAIN-SUFFIX,cmicapm.com
+# 中国联通移动广告与开屏推广 SDK（smartad.10010.com 850 次 + m1.ad.10010.com 62 次，全天最高频重试风暴，升格静默丢弃）
+DOMAIN-SUFFIX,smartad.10010.com
+DOMAIN-SUFFIX,ad.10010.com
+# 阿里/UC 系前端与客户端崩溃/性能遥测 SDK（px.effirst.com 78 次 + px.ucweb.com 70 次，升格静默丢弃抑制重试）
+DOMAIN-SUFFIX,px.effirst.com
+DOMAIN-SUFFIX,px.ucweb.com
 
 # Game Ads / Telemetry（游戏聚合广告与统计日志，高频重试风暴升格 REJECT-DROP）
 # 青瓷游戏阿里云 SLS 日志上报（2 小时狂试 1,202 次，从 AdRules 普通 REJECT 升格）
@@ -216,3 +242,13 @@ DOMAIN-SUFFIX,tapdb.net
 # Baidu - Telemetry / Security SDK
 # 百度安全风控与跨应用设备指纹上报 SDK（sofire.baidu.com:443，单次日志普通 REJECT 重试 8 次，升格静默丢弃强制退避）
 DOMAIN-SUFFIX,sofire.baidu.com
+
+# Global Ads / Analytics（海外高频重试广告与统计上报，升格 REJECT-DROP 强制退避）
+# Google 广告投放主接口（googleads.g.doubleclick.net，全天普通 REJECT 重试 537 次，仅针对广告子域升格静默丢弃）
+DOMAIN-SUFFIX,googleads.g.doubleclick.net
+# Google Firebase App Analytics 移动端统计上报（全天普通 REJECT 重试 145 次，从 Rejectlist 迁移升格静默丢弃）
+DOMAIN-SUFFIX,app-analytics-services.com
+# Apple iAd/Search Ads 移动广告归因与追踪 SDK（ca.iadsdk.apple.com，全天普通 REJECT 重试 88 次，升格静默丢弃）
+DOMAIN-SUFFIX,ca.iadsdk.apple.com
+# Google Firebase 日志与遥测上报接口（firebaselogging-pa.googleapis.com，全天普通 REJECT 重试 58 次，升格静默丢弃）
+DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com

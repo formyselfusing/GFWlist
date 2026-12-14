@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-12
+# UPDATED: 2026-12-14
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 42
+# DOMAIN-SUFFIX: 44
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 42
+# TOTAL: 44
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -78,7 +78,7 @@ DOMAIN-SUFFIX,vod-qcloud.com
 DOMAIN-SUFFIX,shortconn.im.qcloud.com
 
 # Bank / Carrier Auth
-# 中国移动统一认证本机号码一键登录网关（verify/onekey1.cmpassport.com，银行等国内 App 登录依赖；log-h5 已在 Rejectlist 单独拦截）
+# 中国移动统一认证本机号码一键登录网关（verify/onekey1.cmpassport.com，银行等国内 App 登录依赖；log-h5/log2 已在 Rejectlist 单独拦截）
 DOMAIN-SUFFIX,cmpassport.com
 
 # Download（国内第三方下载与分流源）
@@ -122,3 +122,7 @@ DOMAIN-SUFFIX,cmzq-office.com
 DOMAIN-SUFFIX,wpscdn.com
 # 中国移动超级 SIM 卡硬件认证与密钥服务（qkms.cmccsim.com，运营商官方认证服务，避免落入 FINAL）
 DOMAIN-SUFFIX,cmccsim.com
+# 山东高速信联「e高速」ETC 及高速出行官方核心业务域（eapi/file.yigaosu.com，13 次落入 FINAL，非 PCDN/埋点）
+DOMAIN-SUFFIX,yigaosu.com
+# 中国联通「沃支付」官方移动支付业务域（mobile.unicompayment.com，2 次落入 FINAL，避免支付走代理）
+DOMAIN-SUFFIX,unicompayment.com
