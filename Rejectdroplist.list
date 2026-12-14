@@ -2,12 +2,12 @@
 # AUTHOR: ordinaryzzyy
 # UPDATED: 2026-12-14
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 113
+# DOMAIN-SUFFIX: 117
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 119
+# TOTAL: 123
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -26,6 +26,8 @@ DOMAIN-SUFFIX,pangolin-sdk-toutiao2.com
 DOMAIN-SUFFIX,apmplus.volces.com
 # 火山引擎移动端安全风控与设备指纹 SDK（mssdk.volces.com，全天普通 REJECT 重试 80 次，与 mssdk.bytedance.com 配套升格静默丢弃）
 DOMAIN-SUFFIX,mssdk.volces.com
+# 穿山甲 DSP 广告投放接口（www.pangolin-dsp-toutiao.com，13 分钟普通 REJECT 重试 64 次，升格静默丢弃）
+DOMAIN-SUFFIX,pangolin-dsp-toutiao.com
 
 # ByteDance - Telemetry / Logs（字节系高频日志与埋点，从 AdRules 普通 REJECT 升格为 REJECT-DROP 降噪省电）
 # 字节跳动数据采集/日志上报（单小时数百次重连）
@@ -198,6 +200,8 @@ DOMAIN-SUFFIX,adkwai.com
 DOMAIN-SUFFIX,open.kwaizt.com
 # 快手联盟广告 SDK 兄弟域（与 open.kwaizt.com 配套静默丢弃）
 DOMAIN-SUFFIX,open.kuaishouzt.com
+# 快手联盟/磁力引擎广告 SDK 接口（open.e.kuaishou.com，13 分钟普通 REJECT 重试 82 次，升格静默丢弃）
+DOMAIN-SUFFIX,open.e.kuaishou.com
 
 # Tencent - Ads / Telemetry（腾讯广点通广告与 Bugly/RMonitor 监控）
 # 腾讯广点通广告 SDK（单小时 200+ 次高频重连，升格 REJECT-DROP 降噪）
@@ -252,3 +256,9 @@ DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,ca.iadsdk.apple.com
 # Google Firebase 日志与遥测上报接口（firebaselogging-pa.googleapis.com，全天普通 REJECT 重试 58 次，升格静默丢弃）
 DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
+
+# Domestic Ad SDKs / Telemetry（第三方广告监测与电商广告高频重试，升格 REJECT-DROP 强制退避）
+# 秒针系统移动广告监测与曝光追踪域（g.cn.miaozhen.com，13 分钟普通 REJECT 重试 128 次，升格静默丢弃）
+DOMAIN-SUFFIX,miaozhen.com
+# 京东移动端广告投放与曝光接口（im-x.jd.com，13 分钟普通 REJECT 重试 26 次，升格静默丢弃）
+DOMAIN-SUFFIX,im-x.jd.com

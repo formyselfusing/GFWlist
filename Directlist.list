@@ -2,12 +2,12 @@
 # AUTHOR: ordinaryzzyy
 # UPDATED: 2026-12-14
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 44
+# DOMAIN-SUFFIX: 45
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 44
+# TOTAL: 45
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -126,3 +126,5 @@ DOMAIN-SUFFIX,cmccsim.com
 DOMAIN-SUFFIX,yigaosu.com
 # 中国联通「沃支付」官方移动支付业务域（mobile.unicompayment.com，2 次落入 FINAL，避免支付走代理）
 DOMAIN-SUFFIX,unicompayment.com
+# 苹果官方 Apple Media Products 媒体与 App Store 分发域（afs.ampaeservices.com，上游 Apple.list 漏收，避免落入 FINAL）
+DOMAIN-SUFFIX,ampaeservices.com
