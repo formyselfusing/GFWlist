@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-14
+# UPDATED: 2026-12-15
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 45
+# DOMAIN-SUFFIX: 46
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 45
+# TOTAL: 46
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -128,3 +128,5 @@ DOMAIN-SUFFIX,yigaosu.com
 DOMAIN-SUFFIX,unicompayment.com
 # 苹果官方 Apple Media Products 媒体与 App Store 分发域（afs.ampaeservices.com，上游 Apple.list 漏收，避免落入 FINAL）
 DOMAIN-SUFFIX,ampaeservices.com
+# 小米运动健康（Xiaomi Wear）官方核心业务与 FDS 资源 CDN（hlth 92 次 + region-cdn-fds 8 次落入 FINAL，非 PCDN/埋点）
+DOMAIN-SUFFIX,xiaomiwear.com

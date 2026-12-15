@@ -1,13 +1,13 @@
 # NAME: rejectdroplist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-14
+# UPDATED: 2026-12-15
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 117
+# DOMAIN-SUFFIX: 136
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 123
+# TOTAL: 142
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -28,6 +28,8 @@ DOMAIN-SUFFIX,apmplus.volces.com
 DOMAIN-SUFFIX,mssdk.volces.com
 # 穿山甲 DSP 广告投放接口（www.pangolin-dsp-toutiao.com，13 分钟普通 REJECT 重试 64 次，升格静默丢弃）
 DOMAIN-SUFFIX,pangolin-dsp-toutiao.com
+# 穿山甲广告联盟静态素材与包体分发域（p26/sf3/lf3.pglstatp-toutiao.com，全天普通 REJECT 重试 74 次，升格静默丢弃）
+DOMAIN-SUFFIX,pglstatp-toutiao.com
 
 # ByteDance - Telemetry / Logs（字节系高频日志与埋点，从 AdRules 普通 REJECT 升格为 REJECT-DROP 降噪省电）
 # 字节跳动数据采集/日志上报（单小时数百次重连）
@@ -63,6 +65,8 @@ DOMAIN-SUFFIX,lng.xiaohongshu.com
 DOMAIN-SUFFIX,apm-fe.xiaohongshu.com
 # 小红书备用数据埋点上报（t3.xiaohongshu.com，全天普通 REJECT 重试 194 次，从 Rejectlist 迁移升格静默丢弃）
 DOMAIN-SUFFIX,t3.xiaohongshu.com
+# 小红书 App 崩溃日志上报（全天普通 REJECT 重试 58 次，从 Rejectlist 迁移升格静默丢弃）
+DOMAIN-SUFFIX,crash.xiaohongshu.com
 
 # Bilibili
 # 哔哩哔哩客户端数据流与埋点上报域（普通 REJECT 触发高频重试，升格 REJECT-DROP）
@@ -77,6 +81,8 @@ DOMAIN-SUFFIX,sugar.zhihu.com
 DOMAIN-SUFFIX,mqtt.zhihu.com
 # 知乎客户端崩溃与异常日志上报域（crash2.zhihu.com:443，单次日志普通 REJECT 重试 4 次，升格静默丢弃减少重试）
 DOMAIN-SUFFIX,crash2.zhihu.com
+# 知乎云控配置与广告策略下发域（appcloud2.in.zhihu.com，全天普通 REJECT 重试 124 次，升格静默丢弃）
+DOMAIN-SUFFIX,appcloud2.in.zhihu.com
 
 # ZXID / Mobile Service
 # 卓信 ID 设备指纹与跨应用追踪 SDK（zxid-m.mobileservice.cn，高频重试静默丢弃）
@@ -115,6 +121,12 @@ DOMAIN-SUFFIX,wuchuyun.com
 DOMAIN-SUFFIX,beta456.com
 # 第三方高端口随机子域 PCDN 节点（*.ydycdn.cn:58001，9 次借 .cn 直连潜伏，静默丢弃防偷跑上行）
 DOMAIN-SUFFIX,ydycdn.cn
+# 第三方高端口随机子域 PCDN 边缘节点（vvqhvqqhbjdhbde.jspcdn.cn:20443，普通 REJECT 重试 131 次，升格静默丢弃）
+DOMAIN-SUFFIX,jspcdn.cn
+# 第三方高端口随机哈希 PCDN 边缘节点（54 位哈希子域 :16718，与 wuchuyun/beta456 同源，经直连潜伏 5 次，静默丢弃防偷跑上行）
+DOMAIN-SUFFIX,bjmxy.net
+# 抖音冷视频伴生第三方边缘/PCDN 疑似马甲域（tjdl06.ankltoken.com，19 次落入 FINAL 偷跑代理流量，静默丢弃回退正规 CDN）
+DOMAIN-SUFFIX,ankltoken.com
 
 # Community PCDN / P2P-STUN Blocklist（2026 社区活跃 PCDN 规则库精选补漏，已去重 Cats-Team AdRules 并剔除误杀，与上方本人自抓 PCDN 区分）
 # --- Tier 1：第三方纯 PCDN / 边缘云独立主域 ---
@@ -192,6 +204,8 @@ DOMAIN-SUFFIX,getui.net
 DOMAIN-SUFFIX,sdk-open-phone.getui.com
 # 个推 SDK 推送与设备信息上报节点（c-hzgt2.getui.com:443，单次日志普通 REJECT 重试 6 次，补齐个推静默丢弃覆盖）
 DOMAIN-SUFFIX,c-hzgt2.getui.com
+# 个推 OneID 跨应用设备指纹与推送域（oneid.gepush.com，全天普通 REJECT 重试 66 次，升格静默丢弃）
+DOMAIN-SUFFIX,gepush.com
 
 # Kuaishou Ads
 # 快手联盟/磁力引擎移动广告 SDK 主域（静默丢弃防高频重试）
@@ -213,6 +227,9 @@ DOMAIN-SUFFIX,rmonitor.qq.com
 DOMAIN-SUFFIX,bugly.qq.com
 # 腾讯广点通/优量汇广告 QUIC SDK 接口（sdkquic.e.qq.com:443，单次日志普通 REJECT 重试 6 次，与 sdk.e.qq.com 同源升格静默丢弃）
 DOMAIN-SUFFIX,sdkquic.e.qq.com
+# 腾讯移动数据统计与灯塔埋点上报域（oth.eve.mdt.qq.com:8081 重试 340 次 + otheve.beacon.qq.com 重试 44 次，升格静默丢弃）
+DOMAIN-SUFFIX,mdt.qq.com
+DOMAIN-SUFFIX,beacon.qq.com
 
 # Alibaba / China Mobile Telemetry
 # 阿里实人/风控设备指纹 SDK（umdc 落入 FINAL 且 mum 高频重连，统一静默丢弃）
@@ -256,9 +273,26 @@ DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,ca.iadsdk.apple.com
 # Google Firebase 日志与遥测上报接口（firebaselogging-pa.googleapis.com，全天普通 REJECT 重试 58 次，升格静默丢弃）
 DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
+# GitHub 客户端与网页端遥测收集接口（collector.github.com，全天普通 REJECT 重试 392 次，升格静默丢弃）
+DOMAIN-SUFFIX,collector.github.com
+# Google Analytics 网站与移动端访问统计域（www.google-analytics.com，全天普通 REJECT 重试 309 次，升格静默丢弃）
+DOMAIN-SUFFIX,google-analytics.com
+# V2EX exe-stats 站点流量统计上报域（stats.v2core.com，全天落入 FINAL 120 次 + QUIC 94 次，静默丢弃省代理流量）
+DOMAIN-SUFFIX,stats.v2core.com
 
 # Domestic Ad SDKs / Telemetry（第三方广告监测与电商广告高频重试，升格 REJECT-DROP 强制退避）
 # 秒针系统移动广告监测与曝光追踪域（g.cn.miaozhen.com，13 分钟普通 REJECT 重试 128 次，升格静默丢弃）
 DOMAIN-SUFFIX,miaozhen.com
 # 京东移动端广告投放与曝光接口（im-x.jd.com，13 分钟普通 REJECT 重试 26 次，升格静默丢弃）
 DOMAIN-SUFFIX,im-x.jd.com
+# 搜狐访问量与行为埋点统计域（pv.sohu.com，全天普通 REJECT 重试 189 次，升格静默丢弃）
+DOMAIN-SUFFIX,pv.sohu.com
+# 第三方跨应用设备风控与信任校验上报域（global-iuni.checktrustworthiness.com，全天普通 REJECT 重试 130 次，从 Rejectlist 迁移升格静默丢弃）
+DOMAIN-SUFFIX,checktrustworthiness.com
+# 美团移动端 UUID 与行为日志上报 SDK（data-sdk-uuid-log.d.meituan.net，全天普通 REJECT 重试 107 次，升格静默丢弃）
+DOMAIN-SUFFIX,data-sdk-uuid-log.d.meituan.net
+# 滴滴出行客户端广告、遥测与日志网关子域（hd 131 次、omgup 90 次、gwp:25641 54 次、omgup1 39 次，升格静默丢弃）
+DOMAIN-SUFFIX,hd.xiaojukeji.com
+DOMAIN-SUFFIX,omgup.xiaojukeji.com
+DOMAIN-SUFFIX,omgup1.xiaojukeji.com
+DOMAIN-SUFFIX,gwp.xiaojukeji.com

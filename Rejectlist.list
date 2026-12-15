@@ -1,13 +1,13 @@
 # NAME: rejectlist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-14
+# UPDATED: 2026-12-15
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 12
+# DOMAIN-SUFFIX: 11
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 14
+# TOTAL: 13
 
 # Analytics
 # 山东高速信联 CDP 用户数据埋点与营销自动化子域（cdpdata 4 次 + ma 1 次落入 FINAL，仅拦子域避免误伤正常业务）
@@ -24,10 +24,6 @@ DOMAIN,log2.cmpassport.com
 # 心动网络/TapTap 服务遥测域（日志仅见 sentry.tapsvc.com 崩溃与设备状态上报，直接拦截）
 DOMAIN-SUFFIX,tapsvc.com
 
-# Xiaohongshu - Telemetry / Crash（小红书模块移除后补漏，AdRules 未收录的纯上报/埋点域）
-# 小红书 App 崩溃日志上报
-DOMAIN-SUFFIX,crash.xiaohongshu.com
-
 # Domestic Ad SDKs（原墨鱼去开屏模块补漏，AdRules 未收录的小众开屏广告与日志 SDK）
 # 神思/第三方开屏广告联盟 SDK
 DOMAIN-SUFFIX,shenshiads.com
@@ -39,8 +35,8 @@ DOMAIN-SUFFIX,adlog-ztjy.szy.cn
 DOMAIN-SUFFIX,ssp.1rtb.com
 # 行云数聚 Tssp 移动广告与行为统计 SDK（tssp-da/api/tk.all-in-data.com，4 次落入 FINAL，高速类 App 触发）
 DOMAIN-SUFFIX,all-in-data.com
-# 第三方跨应用设备风控与信任校验上报域（global-iuni.checktrustworthiness.com，6 次落入 FINAL，知乎伴生触发）
-DOMAIN-SUFFIX,checktrustworthiness.com
+# 阿里通义千问广告归因与推广追踪域（adtrack.qianwen.com，2 次落入 FINAL，禁止放直连直接拦截）
+DOMAIN-SUFFIX,adtrack.qianwen.com
 
 # ByteDance - Ads
 # 字节跳动巨量引擎广告线索与营销追踪域（原落入 FINAL 走代理）
