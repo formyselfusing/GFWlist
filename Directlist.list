@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-15
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 46
+# DOMAIN-SUFFIX: 47
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 46
+# TOTAL: 47
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -80,6 +80,8 @@ DOMAIN-SUFFIX,shortconn.im.qcloud.com
 # Bank / Carrier Auth
 # 中国移动统一认证本机号码一键登录网关（verify/onekey1.cmpassport.com，银行等国内 App 登录依赖；log-h5/log2 已在 Rejectlist 单独拦截）
 DOMAIN-SUFFIX,cmpassport.com
+# 中国电信天翼账号本机号码一键登录认证网关（id6.me/openapi/networkauth，因 .me 后缀落入 FINAL，避免取号走代理失败）
+DOMAIN-SUFFIX,id6.me
 
 # Download（国内第三方下载与分流源）
 # 第三方文件下载源域（历史直连规则，避免大文件下载消耗代理流量）
