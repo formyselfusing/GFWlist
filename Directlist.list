@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-16
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 50
+# DOMAIN-SUFFIX: 51
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 50
+# TOTAL: 51
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -138,3 +138,5 @@ DOMAIN-SUFFIX,xiaomiwear.com
 DOMAIN-SUFFIX,dittocdn.com
 # 核新同花顺移动端行情长连接服务器（mobi2.123ths.com:9528，4 次落入 FINAL，证券行情自定义端口非 PCDN）
 DOMAIN-SUFFIX,123ths.com
+# 同花顺「投资么」社区业务域（community.touzime.com:443，2 次落入 FINAL，非 PCDN/埋点）
+DOMAIN-SUFFIX,touzime.com
