@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-16
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 51
+# DOMAIN-SUFFIX: 52
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 51
+# TOTAL: 52
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -140,3 +140,5 @@ DOMAIN-SUFFIX,dittocdn.com
 DOMAIN-SUFFIX,123ths.com
 # 同花顺「投资么」社区业务域（community.touzime.com:443，2 次落入 FINAL，非 PCDN/埋点）
 DOMAIN-SUFFIX,touzime.com
+# 核新同花顺关联业务域（www.hxkba.com:443，2 次落入 FINAL，非 PCDN/埋点）
+DOMAIN-SUFFIX,hxkba.com
