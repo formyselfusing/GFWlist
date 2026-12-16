@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-16
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 146
+# DOMAIN-SUFFIX: 147
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 152
+# TOTAL: 153
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -316,3 +316,5 @@ DOMAIN-SUFFIX,omgup1.xiaojukeji.com
 DOMAIN-SUFFIX,gwp.xiaojukeji.com
 # 高疑第三方 SDK / 防封轮换后台心跳域（orzonera/coelacanth.yingt.fun，依托 cwbgp.space 隐藏 NS，每 13 分钟整准点唤醒网络，14 次落入 FINAL 误走代理，静默丢弃试拦截）
 DOMAIN-SUFFIX,yingt.fun
+# 同花顺客户端行为埋点与统计上报域（stat.10jqka.com.cn:443，普通 REJECT 重试 20 次，升格静默丢弃）
+DOMAIN-SUFFIX,stat.10jqka.com.cn
