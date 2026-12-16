@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-16
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 142
+# DOMAIN-SUFFIX: 143
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 148
+# TOTAL: 149
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -273,6 +273,8 @@ DOMAIN-SUFFIX,openlog.tapapis.cn
 # Baidu - Telemetry / Security SDK
 # 百度安全风控与跨应用设备指纹上报 SDK（sofire.baidu.com:443，单次日志普通 REJECT 重试 8 次，升格静默丢弃强制退避）
 DOMAIN-SUFFIX,sofire.baidu.com
+# 百度移动端遥测与浏览器上报域（dlswbr.baidu.com:443，普通 REJECT 重试 32 次，升格静默丢弃）
+DOMAIN-SUFFIX,dlswbr.baidu.com
 
 # Global Ads / Analytics（海外高频重试广告与统计上报，升格 REJECT-DROP 强制退避）
 # Google 广告投放主接口（googleads.g.doubleclick.net，全天普通 REJECT 重试 537 次，仅针对广告子域升格静默丢弃）
