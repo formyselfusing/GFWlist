@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-16
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 145
+# DOMAIN-SUFFIX: 146
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 151
+# TOTAL: 152
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -295,6 +295,8 @@ DOMAIN-SUFFIX,stats.v2core.com
 DOMAIN-SUFFIX,analytics-ingestion.production-public.tubi.io
 # Braze 移动端营销与行为追踪 SDK（sdk.iad-01.braze.com:443，Tubi 触发普通 REJECT 重试 26 次，升格静默丢弃）
 DOMAIN-SUFFIX,sdk.iad-01.braze.com
+# Branch 跨应用深度链接与广告归因统计 SDK（api2.branch.io:443，普通 REJECT 重试 24 次，升格静默丢弃）
+DOMAIN-SUFFIX,api2.branch.io
 
 # Domestic Ad SDKs / Telemetry（第三方广告监测与电商广告高频重试，升格 REJECT-DROP 强制退避）
 # 秒针系统移动广告监测与曝光追踪域（g.cn.miaozhen.com，13 分钟普通 REJECT 重试 128 次，升格静默丢弃）
