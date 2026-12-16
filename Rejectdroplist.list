@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-16
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 139
+# DOMAIN-SUFFIX: 138
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 145
+# TOTAL: 144
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -222,8 +222,6 @@ DOMAIN-SUFFIX,open.e.kuaishou.com
 # Tencent - Ads / Telemetry（腾讯广点通广告与 Bugly/RMonitor 监控）
 # 腾讯广点通广告 SDK（单小时 200+ 次高频重连，升格 REJECT-DROP 降噪）
 DOMAIN-SUFFIX,sdk.e.qq.com
-# 腾讯广点通广告接口（108 次高频重试）
-DOMAIN-SUFFIX,mi.gdt.qq.com
 # 腾讯 Bugly/RMonitor 崩溃与性能监控（210 次高频重试）
 DOMAIN-SUFFIX,rmonitor.qq.com
 DOMAIN-SUFFIX,bugly.qq.com
