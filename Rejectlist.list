@@ -1,13 +1,13 @@
 # NAME: rejectlist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-15
+# UPDATED: 2026-12-16
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 11
+# DOMAIN-SUFFIX: 12
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 13
+# TOTAL: 14
 
 # Analytics
 # 山东高速信联 CDP 用户数据埋点与营销自动化子域（cdpdata 4 次 + ma 1 次落入 FINAL，仅拦子域避免误伤正常业务）
@@ -43,3 +43,7 @@ DOMAIN-SUFFIX,adtrack.qianwen.com
 DOMAIN-SUFFIX,clue.oceanengine.com
 # 字节跳动直播播放器日志上报接口（live-player-log-service.bytedance.com:8900，直连高端口 6 次，精准拦截纯日志上报）
 DOMAIN-SUFFIX,live-player-log-service.bytedance.com
+
+# Alibaba - Telemetry
+# 阿里巴巴自有疑似绿网风控/OSS 静态资源域（OV 证书主体阿里巴巴中国，10 次落入 FINAL 误走代理且 40 秒内连发 8 次，暂先拦截观察是否影响阿里系业务）
+DOMAIN-SUFFIX,greennet-inc.com
