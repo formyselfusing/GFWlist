@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-16
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 140
+# DOMAIN-SUFFIX: 141
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 146
+# TOTAL: 147
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -234,6 +234,8 @@ DOMAIN-SUFFIX,beacon.qq.com
 DOMAIN-SUFFIX,gdt.qq.com
 # 腾讯伽利略移动端遥测与性能上报域（galileotelemetry.tencent.com:443，普通 REJECT 重试 28 次，升格静默丢弃）
 DOMAIN-SUFFIX,galileotelemetry.tencent.com
+# 腾讯雪花客户端统计与遥测上报域（snowflake.qq.com:443，普通 REJECT 重试 20 次，升格静默丢弃）
+DOMAIN-SUFFIX,snowflake.qq.com
 
 # Alibaba / China Mobile Telemetry
 # 阿里实人/风控设备指纹 SDK（umdc 落入 FINAL 且 mum 高频重连，统一静默丢弃）
