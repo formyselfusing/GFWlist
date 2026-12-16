@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-16
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 141
+# DOMAIN-SUFFIX: 142
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 147
+# TOTAL: 148
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -257,6 +257,8 @@ DOMAIN-SUFFIX,ad.10010.com
 # 阿里/UC 系前端与客户端崩溃/性能遥测 SDK（px.effirst.com 78 次 + px.ucweb.com 70 次，升格静默丢弃抑制重试）
 DOMAIN-SUFFIX,px.effirst.com
 DOMAIN-SUFFIX,px.ucweb.com
+# 阿里巴巴自有绿网风控/遥测域（从 Rejectlist 迁移，4 份日志普通 REJECT 连续重试 84 次，升格静默丢弃）
+DOMAIN-SUFFIX,greennet-inc.com
 
 # Game Ads / Telemetry（游戏聚合广告与统计日志，高频重试风暴升格 REJECT-DROP）
 # 青瓷游戏阿里云 SLS 日志上报（2 小时狂试 1,202 次，从 AdRules 普通 REJECT 升格）
