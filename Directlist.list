@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-16
+# UPDATED: 2026-12-17
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 52
+# DOMAIN-SUFFIX: 53
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 52
+# TOTAL: 53
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -64,6 +64,8 @@ DOMAIN-SUFFIX,bytemaimg.com
 DOMAIN-SUFFIX,volccdn.com
 # 字节跳动账号通行证头像与静态图片 CDN（p9-passport.byteacctimg.com，非隐私上报，避免落入 FINAL）
 DOMAIN-SUFFIX,byteacctimg.com
+# 字节跳动/抖音音乐推广与 UGC 媒体分发官方 CDN（v5/v26-awememusicugc.douyinmusicpromotion.com:443，7 次落入 FINAL，非 PCDN/埋点）
+DOMAIN-SUFFIX,douyinmusicpromotion.com
 
 # DiDi
 # 滴滴出行历史业务与调度域名（避免走代理）
