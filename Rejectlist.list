@@ -1,13 +1,13 @@
 # NAME: rejectlist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-16
+# UPDATED: 2026-12-17
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 12
+# DOMAIN-SUFFIX: 11
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 14
+# TOTAL: 13
 
 # Analytics
 # 山东高速信联 CDP 用户数据埋点与营销自动化子域（cdpdata 4 次 + ma 1 次落入 FINAL，仅拦子域避免误伤正常业务）
@@ -35,8 +35,6 @@ DOMAIN-SUFFIX,adlog-ztjy.szy.cn
 DOMAIN-SUFFIX,ssp.1rtb.com
 # 行云数聚 Tssp 移动广告与行为统计 SDK（tssp-da/api/tk.all-in-data.com，4 次落入 FINAL，高速类 App 触发）
 DOMAIN-SUFFIX,all-in-data.com
-# 阿里通义千问广告归因与推广追踪域（adtrack.qianwen.com，2 次落入 FINAL，禁止放直连直接拦截）
-DOMAIN-SUFFIX,adtrack.qianwen.com
 # 乐元素游戏广告事件追踪与归因接口（et-api.happyelements.com:443，小红书信息流期间 2 次落入 FINAL，仅拦子域避免误伤正常游戏）
 DOMAIN-SUFFIX,et-api.happyelements.com
 
