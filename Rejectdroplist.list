@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-17
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 151
+# DOMAIN-SUFFIX: 152
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 158
+# TOTAL: 159
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -267,6 +267,8 @@ DOMAIN-SUFFIX,adtrack.qianwen.com
 DOMAIN-SUFFIX,sjarvis.taobao.com
 # 高德地图客户端双栈行为日志上报域（dualstack-logs.amap.com:443，普通 REJECT 重试 12 次，与 logs.amap.com 配套升格静默丢弃）
 DOMAIN-SUFFIX,dualstack-logs.amap.com
+# 高德地图客户端行为日志上报域（logs.amap.com:443，普通 REJECT 重试 12 次，与 dualstack-logs.amap.com 配套升格静默丢弃）
+DOMAIN-SUFFIX,logs.amap.com
 
 # Game Ads / Telemetry（游戏聚合广告与统计日志，高频重试风暴升格 REJECT-DROP）
 # 青瓷游戏阿里云 SLS 日志上报（2 小时狂试 1,202 次，从 AdRules 普通 REJECT 升格）
