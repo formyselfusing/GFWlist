@@ -4,10 +4,10 @@
 # DOMAIN: 6
 # DOMAIN-SUFFIX: 148
 # DOMAIN-KEYWORD: 0
-# IP-CIDR: 0
+# IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 154
+# TOTAL: 155
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -320,3 +320,5 @@ DOMAIN-SUFFIX,gwp.xiaojukeji.com
 DOMAIN-SUFFIX,yingt.fun
 # 同花顺客户端行为埋点与统计上报域（stat.10jqka.com.cn:443，普通 REJECT 重试 20 次，升格静默丢弃）
 DOMAIN-SUFFIX,stat.10jqka.com.cn
+# 美团 App 内置硬编码 HTTPDNS 服务器 IP（103.37.152.224:80，普通 REJECT 连续重试 476 次，前置静默丢弃强制回退系统 DoH）
+IP-CIDR,103.37.152.224/32,no-resolve
