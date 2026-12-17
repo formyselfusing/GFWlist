@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-17
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 11
+# DOMAIN-SUFFIX: 12
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 13
+# TOTAL: 14
 
 # Analytics
 # 山东高速信联 CDP 用户数据埋点与营销自动化子域（cdpdata 4 次 + ma 1 次落入 FINAL，仅拦子域避免误伤正常业务）
@@ -37,6 +37,8 @@ DOMAIN-SUFFIX,ssp.1rtb.com
 DOMAIN-SUFFIX,all-in-data.com
 # 乐元素游戏广告事件追踪与归因接口（et-api.happyelements.com:443，小红书信息流期间 2 次落入 FINAL，仅拦子域避免误伤正常游戏）
 DOMAIN-SUFFIX,et-api.happyelements.com
+# 第三方程序化 RTB 广告竞价曝光追踪域（trkprod.upst86.com，知乎信息流触发含 bidid/AUCTION_PRICE，落入 FINAL 直接拦截）
+DOMAIN-SUFFIX,upst86.com
 
 # ByteDance - Ads
 # 字节跳动巨量引擎广告线索与营销追踪域（原落入 FINAL 走代理）
