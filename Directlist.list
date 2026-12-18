@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-18
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 55
+# DOMAIN-SUFFIX: 56
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 55
+# TOTAL: 56
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -68,6 +68,8 @@ DOMAIN-SUFFIX,byteacctimg.com
 DOMAIN-SUFFIX,douyinmusicpromotion.com
 # 字节跳动/番茄小说官方静态资源 CDN（lf3-reading.fqnovelstatic.com:443，5 次落入 FINAL，非 PCDN/埋点）
 DOMAIN-SUFFIX,fqnovelstatic.com
+# 字节跳动/番茄小说及红果短剧官方视频点播 CDN（v95-*-videocdn.qznovelvod.com:443，2 次落入 FINAL，避免视频流走代理）
+DOMAIN-SUFFIX,qznovelvod.com
 
 # DiDi
 # 滴滴出行历史业务与调度域名（避免走代理）
