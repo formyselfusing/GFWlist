@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-18
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 157
+# DOMAIN-SUFFIX: 158
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 164
+# TOTAL: 165
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -137,6 +137,8 @@ DOMAIN-SUFFIX,bjmxy.net
 DOMAIN-SUFFIX,ankltoken.com
 # 抖音动态边缘 PCDN 分发节点域（随机 13 位子域 *.dy.zzcdnx.com，TTL 5s，紧随 douyinvod 出现，5 次落入 FINAL 误走代理，静默丢弃）
 DOMAIN-SUFFIX,dy.zzcdnx.com
+# 西安明赋云第三方高端口 PCDN 边缘节点（1e2w5xq.z.cjjd14.com:33443，2 次落入 FINAL 偷跑代理流量，静默丢弃回退正规 CDN）
+DOMAIN-SUFFIX,cjjd14.com
 
 # Community PCDN / P2P-STUN Blocklist（2026 社区活跃 PCDN 规则库精选补漏，已去重 Cats-Team AdRules 并剔除误杀，与上方本人自抓 PCDN 区分）
 # --- Tier 1：第三方纯 PCDN / 边缘云独立主域 ---
