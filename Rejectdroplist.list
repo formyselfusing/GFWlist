@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-18
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 156
+# DOMAIN-SUFFIX: 157
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 163
+# TOTAL: 164
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -60,6 +60,8 @@ DOMAIN-SUFFIX,ads5-normal-lf.zijieapi.com
 DOMAIN-SUFFIX,ads3-normal-lf.zijieapi.com
 # 字节跳动番茄小说 Frontier 长连接与推送网关（frontier100-toutiao-lf.fqnovel.com:443，普通 REJECT 重试 60 次，升格静默丢弃）
 DOMAIN-SUFFIX,frontier100-toutiao-lf.fqnovel.com
+# 字节跳动客户端反馈与遥测上报域（feedback-c.zijieapi.com:443，普通 REJECT 重试 46 次，升格静默丢弃）
+DOMAIN-SUFFIX,feedback-c.zijieapi.com
 
 # Xiaohongshu（小红书埋点与性能监控）
 # 小红书数据埋点主域
