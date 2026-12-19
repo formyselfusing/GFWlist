@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-19
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 57
+# DOMAIN-SUFFIX: 58
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 58
+# TOTAL: 59
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -154,3 +154,5 @@ DOMAIN-SUFFIX,hxkba.com
 DOMAIN-SUFFIX,okaapps.com
 # UU跑腿客户端登录关联阿里云 SLS 日志接口（精准放行以覆盖 AdRules 对 .log.aliyuncs.com 的拦截导致无法登录，保留其余 log.aliyuncs.com 拦截）
 DOMAIN,uu-client-log.cn-beijing.log.aliyuncs.com
+# UU跑腿官方核心业务与登录接口域（userapp/uhsnalysisapi.uupt.com:443，实测落入 FINAL 走美西代理触发登录异常，非 PCDN/第三方埋点）
+DOMAIN-SUFFIX,uupt.com
