@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-21
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 159
+# DOMAIN-SUFFIX: 160
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 166
+# TOTAL: 167
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -220,6 +220,8 @@ DOMAIN-SUFFIX,sdk-open-phone.getui.com
 DOMAIN-SUFFIX,c-hzgt2.getui.com
 # 个推 OneID 跨应用设备指纹与推送域（oneid.gepush.com，全天普通 REJECT 重试 66 次，升格静默丢弃）
 DOMAIN-SUFFIX,gepush.com
+# 极光推送 JPush 统计与设备状态上报域（stats/ali-stats/tsis/gd-stats.jpush.cn，普通 REJECT 合计重试 164 次，iOS 通知走 APNs 无需保留，升格静默丢弃）
+DOMAIN-SUFFIX,jpush.cn
 
 # Kuaishou Ads
 # 快手联盟/磁力引擎移动广告 SDK 主域（静默丢弃防高频重试）
