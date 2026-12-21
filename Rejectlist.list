@@ -1,13 +1,13 @@
 # NAME: rejectlist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-18
-# DOMAIN: 2
+# UPDATED: 2026-12-21
+# DOMAIN: 3
 # DOMAIN-SUFFIX: 13
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 15
+# TOTAL: 16
 
 # Analytics
 # 山东高速信联 CDP 用户数据埋点与营销自动化子域（cdpdata 4 次 + ma 1 次落入 FINAL，仅拦子域避免误伤正常业务）
@@ -15,6 +15,8 @@ DOMAIN-SUFFIX,cdpdata.xlkeji.net
 DOMAIN-SUFFIX,ma.xlkeji.net
 # 「不蒜子」第三方网页访问量统计脚本（busuanzi.ibruce.info:443，17 次落入 FINAL，纯统计埋点拦截）
 DOMAIN-SUFFIX,busuanzi.ibruce.info
+# 东方福利网前端行为追踪与埋点子域（trace.dongfangfuli.com:443，3 次落入 FINAL；精准拦截且保留 Directlist 中 dongfangfuli.com 核心商城业务）
+DOMAIN,trace.dongfangfuli.com
 
 # China Mobile Passport - Telemetry
 # 中国移动统一认证 H5 行为日志上报（精准拦截遥测，同时保留 Directlist 中 cmpassport.com 一键登录功能）
