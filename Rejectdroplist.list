@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-21
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 160
+# DOMAIN-SUFFIX: 161
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 167
+# TOTAL: 168
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -323,6 +323,8 @@ DOMAIN-SUFFIX,api2.branch.io
 DOMAIN-SUFFIX,api-adservices.apple.com
 # Oracle Cloud OCI 遥测代理上报域（proxy.telemetry.us-ashburn-1.oci.oraclecloud.com:443，普通 REJECT 重试 50 次，升格静默丢弃）
 DOMAIN-SUFFIX,proxy.telemetry.us-ashburn-1.oci.oraclecloud.com
+# Singular iOS SKAdNetwork 移动广告归因追踪域（skan.singular.net:443，普通 REJECT 重试 54 次，升格静默丢弃）
+DOMAIN-SUFFIX,skan.singular.net
 
 # Domestic Ad SDKs / Telemetry（第三方广告监测与电商广告高频重试，升格 REJECT-DROP 强制退避）
 # 秒针系统移动广告监测与曝光追踪域（g.cn.miaozhen.com，13 分钟普通 REJECT 重试 128 次，升格静默丢弃）
