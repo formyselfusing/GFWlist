@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-21
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 14
+# DOMAIN-SUFFIX: 15
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 17
+# TOTAL: 18
 
 # Analytics
 # 山东高速信联 CDP 用户数据埋点与营销自动化子域（cdpdata 4 次 + ma 1 次落入 FINAL，仅拦子域避免误伤正常业务）
@@ -45,6 +45,8 @@ DOMAIN-SUFFIX,et-api.happyelements.com
 DOMAIN-SUFFIX,upst86.com
 # 青瓷游戏移动端 SDK 日志上报子域（sdklog.qcplay3.com:443，3 次落入 FINAL，仅拦日志子域避免误伤正常游戏业务）
 DOMAIN-SUFFIX,sdklog.qcplay3.com
+# 青瓷游戏移动端 SDK 日志上报子域（sdklog.qcplay4.com:443，3 次落入 FINAL，仅拦日志子域避免误伤正常游戏业务）
+DOMAIN-SUFFIX,sdklog.qcplay4.com
 
 # ByteDance - Ads
 # 字节跳动巨量引擎广告线索与营销追踪域（原落入 FINAL 走代理）
