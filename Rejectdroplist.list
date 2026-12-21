@@ -1,13 +1,13 @@
 # NAME: rejectdroplist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-18
+# UPDATED: 2026-12-21
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 158
+# DOMAIN-SUFFIX: 159
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 165
+# TOTAL: 166
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -139,6 +139,8 @@ DOMAIN-SUFFIX,ankltoken.com
 DOMAIN-SUFFIX,dy.zzcdnx.com
 # 西安明赋云第三方高端口 PCDN 边缘节点（1e2w5xq.z.cjjd14.com:33443，2 次落入 FINAL 偷跑代理流量，静默丢弃回退正规 CDN）
 DOMAIN-SUFFIX,cjjd14.com
+# 第三方高端口纯数字随机子域 PCDN 边缘节点（24891971.qtaeixd.com:18043，5 次落入 FINAL 偷跑代理流量，静默丢弃回退正规 CDN）
+DOMAIN-SUFFIX,qtaeixd.com
 
 # Community PCDN / P2P-STUN Blocklist（2026 社区活跃 PCDN 规则库精选补漏，已去重 Cats-Team AdRules 并剔除误杀，与上方本人自抓 PCDN 区分）
 # --- Tier 1：第三方纯 PCDN / 边缘云独立主域 ---
