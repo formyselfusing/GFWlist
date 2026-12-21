@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-21
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 162
+# DOMAIN-SUFFIX: 163
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 169
+# TOTAL: 170
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -350,3 +350,5 @@ DOMAIN-SUFFIX,stat.10jqka.com.cn
 IP-CIDR,103.37.152.224/32,no-resolve
 # GrowingIO 第三方增长分析与用户行为埋点 SDK（wxapi/api-os.growingio.com:443，普通 REJECT 合计重试 141 次，升格静默丢弃）
 DOMAIN-SUFFIX,growingio.com
+# 东方福利网前端阿里云 SLS 日志上报域（dffe-log.cn-shanghai.log.aliyuncs.com:443，普通 REJECT 重试 72 次，精准升格静默丢弃）
+DOMAIN-SUFFIX,dffe-log.cn-shanghai.log.aliyuncs.com
