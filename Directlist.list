@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-21
+# UPDATED: 2026-12-25
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 59
+# DOMAIN-SUFFIX: 60
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 59
+# TOTAL: 60
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -30,6 +30,8 @@ DOMAIN-SUFFIX,sgcc.com
 DOMAIN-SUFFIX,eydpic.com
 # 国家电网「电e宝」官方移动缴费与图片 CDN（rmage.95598pay.com:443，2 次落入 FINAL，非 PCDN/埋点）
 DOMAIN-SUFFIX,95598pay.com
+# 国中康健集团「国中健康」App 核心业务接口（国家电网与通用技术集团合资医疗平台，app.hchina.com:443，41 次落入 FINAL，非 PCDN/埋点）
+DOMAIN-SUFFIX,hchina.com
 
 # NIO（蔚来汽车）
 # 蔚来 App 与车控核心接口（icar/app/matrix-api.nio.com，避免走代理）
