@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-25
+# UPDATED: 2026-12-26
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 60
+# DOMAIN-SUFFIX: 61
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 60
+# TOTAL: 61
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -88,6 +88,8 @@ DOMAIN-SUFFIX,tlivesdk.com
 DOMAIN-SUFFIX,vod-qcloud.com
 # 腾讯云 IM 短连接网关（覆盖 Global.list 误判走代理的国内 App 即时通讯连接）
 DOMAIN-SUFFIX,shortconn.im.qcloud.com
+# 腾讯云即时通信 IM 国内调度服务（1400129271l4c.my-imcloud.com:80/8080，4 次落入 FINAL，CNAME dispatch-cn-imsdk.my-imcloud.com 解析国内电信 IP，非 PCDN/埋点）
+DOMAIN-SUFFIX,my-imcloud.com
 
 # Bank / Carrier Auth
 # 中国移动统一认证本机号码一键登录网关（verify/onekey1.cmpassport.com，银行等国内 App 登录依赖；log-h5/log2 已在 Rejectlist 单独拦截）
