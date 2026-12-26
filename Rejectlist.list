@@ -1,13 +1,13 @@
 # NAME: rejectlist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-21
+# UPDATED: 2026-12-26
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 15
+# DOMAIN-SUFFIX: 16
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 18
+# TOTAL: 19
 
 # Analytics
 # 山东高速信联 CDP 用户数据埋点与营销自动化子域（cdpdata 4 次 + ma 1 次落入 FINAL，仅拦子域避免误伤正常业务）
@@ -17,6 +17,8 @@ DOMAIN-SUFFIX,ma.xlkeji.net
 DOMAIN-SUFFIX,busuanzi.ibruce.info
 # 东方福利网前端行为追踪与埋点子域（trace.dongfangfuli.com:443，3 次落入 FINAL；精准拦截且保留 Directlist 中 dongfangfuli.com 核心商城业务）
 DOMAIN,trace.dongfangfuli.com
+# PostHog 海外产品行为分析与遥测上报（us.posthog.com:443，3 次落入 FINAL，纯统计埋点拦截）
+DOMAIN-SUFFIX,posthog.com
 
 # China Mobile Passport - Telemetry
 # 中国移动统一认证 H5 行为日志上报（精准拦截遥测，同时保留 Directlist 中 cmpassport.com 一键登录功能）
