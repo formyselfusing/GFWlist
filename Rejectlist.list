@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-27
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 18
+# DOMAIN-SUFFIX: 19
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 21
+# TOTAL: 22
 
 # Analytics
 # 山东高速信联 CDP 用户数据埋点与营销自动化子域（cdpdata 4 次 + ma 1 次落入 FINAL，仅拦子域避免误伤正常业务）
@@ -63,3 +63,5 @@ DOMAIN-SUFFIX,dig.bdurl.net
 DOMAIN-SUFFIX,jspcdn.cn
 # 国内 PCDN 视频分发与第三方边缘节点域（*.v1d.pkoplink.com:443，静默丢包导致抖音拉流超时卡顿，改用普通 REJECT 快速回退官方 CDN）
 DOMAIN-SUFFIX,pkoplink.com
+# 抖音冷视频伴生第三方边缘 PCDN 马甲域（tjdl*.ankltoken.com:443，静默丢包导致拉流超时卡顿，改用普通 REJECT 快速回退官方 CDN）
+DOMAIN-SUFFIX,ankltoken.com
