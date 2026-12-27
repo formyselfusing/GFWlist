@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-27
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 164
+# DOMAIN-SUFFIX: 163
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 171
+# TOTAL: 170
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -32,8 +32,6 @@ DOMAIN-SUFFIX,pangolin-dsp-toutiao.com
 DOMAIN-SUFFIX,pglstatp-toutiao.com
 
 # ByteDance - Telemetry / Logs（字节系高频日志与埋点，从 AdRules 普通 REJECT 升格为 REJECT-DROP 降噪省电）
-# 字节跳动数据采集/日志上报（单小时数百次重连）
-DOMAIN-SUFFIX,dig.bdurl.net
 # 抖音客户端杂项日志上报
 DOMAIN-SUFFIX,log0-misc-hl.amemv.com
 # 字节跳动性能与异常监控上报
