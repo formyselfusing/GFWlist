@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-29
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 161
+# DOMAIN-SUFFIX: 162
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 168
+# TOTAL: 169
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -287,6 +287,8 @@ DOMAIN-SUFFIX,tapdb.net
 DOMAIN-SUFFIX,openlog.tapapis.cn
 # TapTap / 心动网络阿里云 SLS 日志上报子域（tap-snow 普通 REJECT 重试 93 次，精准升格静默丢弃）
 DOMAIN-SUFFIX,tap-snow.cn-beijing.dualstack.log.aliyuncs.com
+# TapTap / 心动网络客户端阿里云 SLS 日志上报子域（tap-client-logs-bj 普通 REJECT 重试 19 次，精准升格静默丢弃）
+DOMAIN-SUFFIX,tap-client-logs-bj.cn-beijing.dualstack.log.aliyuncs.com
 
 # Baidu - Telemetry / Security SDK
 # 百度安全风控与跨应用设备指纹上报 SDK（sofire.baidu.com:443，单次日志普通 REJECT 重试 8 次，升格静默丢弃强制退避）
