@@ -1,13 +1,13 @@
 # NAME: rejectdroplist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-27
+# UPDATED: 2026-12-29
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 159
+# DOMAIN-SUFFIX: 160
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 166
+# TOTAL: 167
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -62,6 +62,8 @@ DOMAIN-SUFFIX,frontier100-toutiao-lf.fqnovel.com
 DOMAIN-SUFFIX,feedback-c.zijieapi.com
 # 字节跳动直播播放器日志上报接口（live-player-log-service.bytedance.com:8900，UDP 普通 REJECT 每秒高频重试引发风暴，升格静默丢弃降噪省电）
 DOMAIN-SUFFIX,live-player-log-service.bytedance.com
+# 字节跳动巨量引擎广告分析与归因上报（analytics.oceanengine.com:443，AdRules 普通 REJECT 重试 102 次，升格静默丢弃）
+DOMAIN-SUFFIX,analytics.oceanengine.com
 
 # Xiaohongshu（小红书埋点与性能监控）
 # 小红书数据埋点主域
