@@ -1,13 +1,13 @@
 # NAME: rejectlist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-27
+# UPDATED: 2026-12-30
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 20
+# DOMAIN-SUFFIX: 21
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 23
+# TOTAL: 24
 
 # Analytics
 # 山东高速信联 CDP 用户数据埋点与营销自动化子域（cdpdata 4 次 + ma 1 次落入 FINAL，仅拦子域避免误伤正常业务）
@@ -67,3 +67,5 @@ DOMAIN-SUFFIX,pkoplink.com
 DOMAIN-SUFFIX,ankltoken.com
 # 抖音动态边缘 PCDN 分发节点域（*.dy.zzcdnx.com:443，由原 dy.zzcdnx.com 扩为父域并改为普通 REJECT，避免静默丢包导致拉流超时卡顿）
 DOMAIN-SUFFIX,zzcdnx.com
+# 国内电信/抖音前台 TCP 视频拉流 PCDN 边缘节点（*.ctlcdn.net:443，静默丢包触发 105 次 5.15s 超时转圈，改用普通 REJECT 毫秒级回退官方 CDN）
+DOMAIN-SUFFIX,ctlcdn.net

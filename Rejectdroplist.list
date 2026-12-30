@@ -1,13 +1,13 @@
 # NAME: rejectdroplist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-29
+# UPDATED: 2026-12-30
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 164
+# DOMAIN-SUFFIX: 163
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 171
+# TOTAL: 170
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -116,8 +116,6 @@ DOMAIN-SUFFIX,kuiniuca.com
 DOMAIN-SUFFIX,sjxydc.com
 # 字节跳动/抖音底层边缘云与 PCDN 调度服务（vc-brain/vc-mirror.ndcpp.com，从 Directlist 迁移静默丢弃）
 DOMAIN-SUFFIX,ndcpp.com
-# 国内电信/视频 PCDN 边缘节点（12 位随机乱码子域，如 jehbdghbihvd.ctlcdn.net，11 次落入 FINAL 偷跑代理流量）
-DOMAIN-SUFFIX,ctlcdn.net
 # 字节系 9681 端口 PCDN/推送马甲域（notify-svc-main-r3.whinbrook.com:9681，与 ndcpp.com 同端口，6 次落入 FINAL）
 DOMAIN-SUFFIX,whinbrook.com
 # 国内视频 PCDN 边缘调度节点（pchyd-vd2-p.lcftech.com，3 次落入 FINAL）
