@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-30
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 163
+# DOMAIN-SUFFIX: 162
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 170
+# TOTAL: 169
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -110,7 +110,6 @@ DOMAIN-SUFFIX,tianwenca.com
 # 国内视频/直播 PCDN 边缘节点（高端口随机子域，原落入 FINAL 易偷跑代理流量，静默丢弃）
 DOMAIN-SUFFIX,wmzfylgdsz.com
 DOMAIN-SUFFIX,norglo.com
-DOMAIN-SUFFIX,qrstuvwxyzab.com
 # 国内 PCDN 节点（kuiniuca 67 次重试 + sjxydc 落入 FINAL）
 DOMAIN-SUFFIX,kuiniuca.com
 DOMAIN-SUFFIX,sjxydc.com

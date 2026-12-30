@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2026-12-30
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 21
+# DOMAIN-SUFFIX: 22
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 24
+# TOTAL: 25
 
 # Analytics
 # 山东高速信联 CDP 用户数据埋点与营销自动化子域（cdpdata 4 次 + ma 1 次落入 FINAL，仅拦子域避免误伤正常业务）
@@ -69,3 +69,5 @@ DOMAIN-SUFFIX,ankltoken.com
 DOMAIN-SUFFIX,zzcdnx.com
 # 国内电信/抖音前台 TCP 视频拉流 PCDN 边缘节点（*.ctlcdn.net:443，静默丢包触发 105 次 5.15s 超时转圈，改用普通 REJECT 毫秒级回退官方 CDN）
 DOMAIN-SUFFIX,ctlcdn.net
+# 抖音纯数字随机子域前台视频拉流 PCDN 节点（*.qrstuvwxyzab.com:443，静默丢包触发 2.6–5.15s 超时卡顿，改用普通 REJECT 毫秒级回退官方 CDN）
+DOMAIN-SUFFIX,qrstuvwxyzab.com
