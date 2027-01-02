@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: formyselfusing
-# UPDATED: 2026-12-26
+# UPDATED: 2027-01-02
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 61
+# DOMAIN-SUFFIX: 62
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 61
+# TOTAL: 62
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -160,3 +160,5 @@ DOMAIN-SUFFIX,okaapps.com
 DOMAIN-SUFFIX,uupt.com
 # 东方福利网企业福利商城核心业务、收银台与静态资源 CDN（m/oss-scm-goods-prd/fecdn/mcashier.dongfangfuli.com，79 次落入 FINAL；埋点子域 trace.dongfangfuli.com 已在 Rejectlist 单独精准拦截）
 DOMAIN-SUFFIX,dongfangfuli.com
+# 企业内部 OA 办公系统核心域（含 oa.wgkyz.com 等子域，避免落入 FINAL 走代理，非 PCDN/埋点）
+DOMAIN-SUFFIX,wgkyz.com
