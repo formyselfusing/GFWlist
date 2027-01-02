@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2027-01-02
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 62
+# DOMAIN-SUFFIX: 63
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 62
+# TOTAL: 63
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -162,3 +162,5 @@ DOMAIN-SUFFIX,uupt.com
 DOMAIN-SUFFIX,dongfangfuli.com
 # 企业内部 OA 办公系统核心域（含 oa.wgkyz.com 等子域，避免落入 FINAL 走代理，非 PCDN/埋点）
 DOMAIN-SUFFIX,wgkyz.com
+# 聚水潭（Jushuitan）电商 SaaS ERP 核心登录与业务域（erp321.com，避免落入 FINAL 走代理，非 PCDN/埋点）
+DOMAIN-SUFFIX,erp321.com
