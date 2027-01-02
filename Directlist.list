@@ -2,12 +2,12 @@
 # AUTHOR: formyselfusing
 # UPDATED: 2027-01-02
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 65
+# DOMAIN-SUFFIX: 66
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 65
+# TOTAL: 66
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -120,6 +120,8 @@ DOMAIN-SUFFIX,spark.xd.com
 DOMAIN-SUFFIX,alyasset.com
 # 抖音冷视频关联的国内边缘下载节点（dl04.gxcould.com，避免大视频流落入 FINAL）
 DOMAIN-SUFFIX,gxcould.com
+# 阿里云云盾 WAF 5.0 官方 CNAME 防护调度与回源域（*.yundunwaf5.com，国内站点与 ERP 接入，避免走代理绕路或触发风控）
+DOMAIN-SUFFIX,yundunwaf5.com
 
 # Domestic Services / CDN / SDK
 # 兑吧/优兑国内活动页与积分商城 CDN（csopmweb-cdn/spm.iyoudui.com，银行/运营商 App 内嵌，避免落入 FINAL）
